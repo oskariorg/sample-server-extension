@@ -16,3 +16,4 @@ target/
 */nbactions.xml
 */nb-configuration.xml
 .metadata
+.vscode/
