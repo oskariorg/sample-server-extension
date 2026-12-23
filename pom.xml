@@ -10,7 +10,7 @@
     <name>demo.oskari.org</name>
 
     <properties>
-        <oskari.version>3.4.0</oskari.version>
+        <oskari.version>4.0.0-SNAPSHOT</oskari.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>17</java.version>
     </properties>
